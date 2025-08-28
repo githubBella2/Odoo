@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="master_transaksi_penjualan_root_menu" name="Master Transaksi " />
+
+    <menuitem id="master_transaksi_penjualan_property_menu" name="Transaksi Penjualan" parent="master_transaksi_penjualan_root_menu" action="action_master_transaksi_penjualan_root" sequence="10"/>
+
+    <!-- <menuitem id="master_transaksi_penjualan_report" name="Laporan Transaksi Penjualan" parent="master_transaksi_penjualan_root_menu" action="action_transaksi_penjualan_report_wizard" sequence="20"/> -->
+
+</odoo>

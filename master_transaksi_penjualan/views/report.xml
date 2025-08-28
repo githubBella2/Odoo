@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Report Action -->
+    <!-- <report
+        id="action_report_transaksi_penjualan"
+        model="master_transaksi_penjualan"
+        string="Laporan Transaksi Penjualan"
+        report_type="qweb-pdf"
+        name="master_transaksi_penjualan.report_transaksi_penjualan"
+        file="master_transaksi_penjualan.report_transaksi_penjualan"
+        attachment_use="False"
+    /> -->
+
+    <!-- Report Template -->
+    <!-- <template id="report_transaksi_penjualan">
+        <t t-call="web.html_container">
+            <t t-foreach="doc_ids" t-as="o">
+                <t t-call="web.basic_layout">
+                    <div class="page">
+                        <h2>Laporan Transaksi Penjualan</h2>
+                        <table class="table table-sm">
+                            <thead>
+                                <tr>
+                                    <th>Kode Barang</th>
+                                    <th>Kode Customer</th>
+                                    <th>Nama Barang</th>
+                                    <th>Harga Satuan</th>
+                                    <th>Jumlah</th>
+                                    <th>Harga Total</th>
+                                    <th>Tanggal</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="docs" t-as="record">
+                                    <td><span t-field="record.kode_barang.name"/></td>
+                                    <td><span t-field="record.kode_customer.name"/></td>
+                                    <td><span t-field="record.nama_barang"/></td>
+                                    <td><span t-field="record.harga_jual"/></td>
+                                    <td><span t-field="record.jumlah"/></td>
+                                    <td><span t-field="record.harga_total"/></td>
+                                    <td><span t-field="record.tanggal"/></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template> -->
+</odoo>

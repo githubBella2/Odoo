@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <menuitem id="master_item_root_menu" name="Master Item" />
+
+<menuitem 
+    id="master_item_property_menu" name="Property oke" parent="master_item_root_menu" action="action_master_item_root" sequence="10"/>
+ 
+</odoo>

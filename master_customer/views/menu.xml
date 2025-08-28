@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="master_customer_root_menu" name="Master Customer" />
+
+    <menuitem id="master_customer_property_menu" name="Menu Cust" parent="master_customer_root_menu" action="action_master_customer_root" sequence="10"/>
+
+</odoo>

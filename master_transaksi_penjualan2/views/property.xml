@@ -1,0 +1,72 @@
+<odoo>
+
+    <!-- Tree View of Real Estate Module -->
+    <record id="tree_real_estate_root" model="ir.ui.view">
+        <field name="name">master.transaksi.penjualan.view.tree</field>
+        <field name="model">master_transaksi_penjualan</field>
+        <field name="arch" type="xml">
+            <tree string="Property" sample="1">
+                <field name="nomor_transaksi"/>
+                <field name="kode_customer"/>
+                <field name="kode_barang"/>
+                <field name="nama_barang"/>
+                <field name="harga_jual"/>
+                <field name="jumlah"/>
+                
+            </tree>
+        </field>
+    </record>
+
+    <!-- Form View of Real Estate Module -->
+    <record id="form_master_transaksi_penjualan_root" model="ir.ui.view">
+        <field name="name">master.transaksi.penjualan.property.view.form</field>
+        <field name="model">master_transaksi_penjualan</field>
+        <field name="arch" type="xml">
+            <form string="Property">
+                <sheet>
+                    <group name="base" string="Transaksi Penjualan">
+                        <field name="nomor_transaksi" readonly="1"/>
+                        <field name="kode_customer"/>
+                        <field name="kode_barang"/>
+                        <field name="nama_barang"/>
+                        <field name="harga_jual"/>
+                        <field name="jumlah"/>
+                        
+
+                    </group>
+
+
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+
+
+
+
+
+    <record id="action_master_transaksi_penjualan_root" model="ir.actions.act_window">
+        <field name="name">Data Transaksi Penjualan 2</field>
+        <field name="res_model">master_transaksi_penjualan</field>
+        <field name="view_mode">tree,form</field>
+        <field name="domain">[]</field>
+        <field name="context">{}</field>
+        <field name="help" type="html">
+            <field name="kode_barang"/>
+            <field name="harga_jual"/>
+            <p>Add a new Transaksi</p>
+            <p>Baru</p>
+            <p class="oe_view_nocontent_create">
+            Click to start preparing a new prepaid revenue.
+            </p>
+            <p>
+            This view can be used by accountants in order to collect information about prepaid revenues based on start date and end date. It then allows to generate the corresponding cutoff journal entry in one click.
+            </p>
+        </field>
+    </record>
+
+
+
+</odoo>
+

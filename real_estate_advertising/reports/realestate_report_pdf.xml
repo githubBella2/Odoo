@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <report id="menu_report_realestate" model="real.estate.property" string="Print PDF" report_type="qweb-pdf" 
+    name="real_estate_advertising.data_report_realestate" file="real_estate_advertising.data_report_realestate"/>
+
+    <template id="data_report_realestate" name="template_name">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <div class="header" style="padding-top-50px">
+                    <table style="border:0px;" width="100%">
+                        <tr style="padding-10px;">
+                            <td style="padding-2px;" width="50%;">
+                                <span t-field="o.name">
+                                </span>
+                            </td>
+                            <td style="padding-2px; text-align:right">
+                                <span t-field="o.date_availability">
+                                </span>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+                <div>
+                    <style>
+                table , tr, td, {
+                    border:1px solid black;
+                    border-collapse: collapse;
+                }
+                    </style>
+                    <table width="100%">
+                        <tr>
+                            <td width="35%">
+                                <span>Name</span>
+                            </td>
+                            <td width="10%">
+                                <span>Expected Price</span>
+                            </td>
+                            <td width="10%">
+                                <span>Bedrooms</span>
+                            </td>
+                            <td width="20%">
+                                <span>Living Area</span>
+                            </td>
+                            <td width="25%">
+                                <span>Selling Price</span>
+                            </td>
+                        </tr>
+                        <t t-foreach="o.id" t-as="line">
+                            <tr>
+                                <td>
+                                    <span t-field="line.name"/>
+                                </td>
+                                <td>
+                                    <span t-field="line.expected_price"/>
+                                </td>
+                                <td>
+                                    <span t-field="line.bedrooms"/>
+                                </td>
+                                <td>
+                                    <span t-field="line.living_area"/>
+                                </td>
+                                <td>
+                                    <span t-field="line.selling_price"/>
+                                </td>
+                            </tr>
+                        </t>
+                    </table>
+                </div>
+            </t>
+        </t>
+    </template>
+
+
+
+
+</odoo>

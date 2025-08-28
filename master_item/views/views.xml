@@ -1,0 +1,60 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+<!--
+    <record model="ir.ui.view" id="master_item.list">
+      <field name="name">master_item list</field>
+      <field name="model">master_item.master_item</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="name"/>
+          <field name="value"/>
+          <field name="value2"/>
+        </tree>
+      </field>
+    </record>
+-->
+
+    <!-- actions opening views on models -->
+<!--
+    <record model="ir.actions.act_window" id="master_item.action_window">
+      <field name="name">master_item window</field>
+      <field name="res_model">master_item.master_item</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+-->
+
+    <!-- server action to the one above -->
+<!--
+    <record model="ir.actions.server" id="master_item.action_server">
+      <field name="name">master_item server</field>
+      <field name="model_id" ref="model_master_item_master_item"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "tree,form",
+          "res_model": model._name,
+        }
+      </field>
+    </record>
+-->
+
+    <!-- Top menu item -->
+<!--
+    <menuitem name="master_item" id="master_item.menu_root"/>
+-->
+    <!-- menu categories -->
+<!--
+    <menuitem name="Menu 1" id="master_item.menu_1" parent="master_item.menu_root"/>
+    <menuitem name="Menu 2" id="master_item.menu_2" parent="master_item.menu_root"/>
+-->
+    <!-- actions -->
+<!--
+    <menuitem name="List" id="master_item.menu_1_list" parent="master_item.menu_1"
+              action="master_item.action_window"/>
+    <menuitem name="Server to list" id="master_item" parent="master_item.menu_2"
+              action="master_item.action_server"/>
+-->
+  </data>
+</odoo>

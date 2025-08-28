@@ -1,0 +1,67 @@
+<odoo>
+  <!-- Tree View of Real Estate Module -->
+  <record id="tree_real_estate_root" model="ir.ui.view">
+    <!-- <p>hELLOw</p> -->
+    <field name="name">master.item.property.view.tree</field>
+    <field name="model">master_item</field>
+    <field name="arch" type="xml">
+      <tree string="Property" sample="1">
+        <field name="kode_barang"/>
+        <field name="nama_barang"/>
+        <field name="stok"/>
+        <field name="harga_jual"/>
+      </tree>
+    </field>
+  </record>
+
+  <!-- Form View of Real Estate Module -->
+  <record id="form_master_item_root" model="ir.ui.view">
+    <field name="name">master.item.property.view.form</field>
+    <field name="model">master_item</field>
+    <field name="arch" type="xml">
+      <form string="Property">
+        <sheet>
+          <group name="base" string="Informasi Barang">
+            <field name="kode_barang"/>
+            <field name="nama_barang"/>
+          </group>
+          <group name="info_stok" string="Informasi Stok ">
+            <field name="stok"/>
+          </group>
+          <group name="info_barang" string="Informasi Harga ">
+            <field name="harga_jual"/>
+          </group>
+        </sheet>
+      </form>
+    </field>
+  </record>
+
+
+
+  <record id="action_master_item_root" model="ir.actions.act_window">
+    <field name="name">ITEM </field>
+    <field name="res_model">master_item</field>
+    <field name="view_mode">tree,form</field>
+
+    <field name="domain">[]</field>
+    <field name="context">{}</field>
+    <field name="help" type="html">
+      <p>Add a new Items</p>
+      <p>Baru</p>
+      <p class="oe_view_nocontent_create">
+            Click to start preparing a new prepaid revenue.
+      </p>
+      <p>
+            This view can be used by accountants in order to collect information about prepaid revenues based on start date and end date. It then allows to generate the corresponding cutoff journal entry in one click.
+      </p>
+    </field>
+  </record>
+</odoo>
+
+<!-- 
+<odoo>
+  <record id="action_master_item_root" model="ir.actions.act_window">
+    <field name="name">ITEM BOSKUH</field>
+    <field name="res_model">master_item</field>  <field name="view_mode">tree,form</field>
+    </record>
+</odoo> -->
